@@ -1,0 +1,19 @@
+{
+  "name": "Türkçe A1 | الدليل الشامل لقواعد اللغة التركية",
+  "short_name": "Türkçe A1",
+  "description": "المنهج الكامل لقواعد اللغة التركية A1 مع الامتحانات والمختبر والاستماع والمعلم الذكي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F9FB",
+  "theme_color": "#0B4F6C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
